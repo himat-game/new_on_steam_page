@@ -387,11 +387,20 @@ def get_short_description(appid: int, primary_data: dict) -> str:
     return f"type={primary_data.get('type')}, appid={appid}"
 
 def choose_image(data: dict) -> Optional[str]:
+    screenshots = data.get("screenshots") or []
+    if screenshots:
+        first = screenshots[0]
+        image = first.get("path_full") or first.get("path_thumbnail")
+        if image:
+            return image
+    movies = data.get("movies") or []
+    if movies and movies[0].get("thumbnail"):
+        return movies[0]["thumbnail"]
     return (data.get("header_image")
             or data.get("capsule_imagev5")
             or data.get("capsule_image")
-            or (data.get("screenshots") or [{}])[0].get("path_full")
             or data.get("background"))
+
 
 def build_new_item(appid: int, data: dict, now_iso: str) -> Dict:
     base_name = data.get("name", f"App {appid}")
