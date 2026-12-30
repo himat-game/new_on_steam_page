@@ -5,7 +5,18 @@
 <link>https://store.steampowered.com/</link>
 <description>Games whose Steam store page just went public (detected)</description>
 <language>ja-jp</language>
-<lastBuildDate>Wed, 30 Dec 2026 12:32:38 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:08:11 +0000</lastBuildDate>
+<item>
+  <title>Ferrylight（新規追加）</title>
+  <link>https://store.steampowered.com/app/5806400/</link>
+  <guid isPermaLink="false">steam-store-published-5806400</guid>
+  <pubDate>Wed, 30 Dec 2026 13:08:11 +0000</pubDate>
+  <description>A cozy puzzle adventure where nobody says a word and the whole world is drawn in ASCII symbols. Work out what happened to the islanders, look into the past with an old lantern and bring color back to the gray islands.</description>
+  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806400/2a9ed09562a78ebdce7ff0380701604fc1b483e4/ss_2a9ed09562a78ebdce7ff0380701604fc1b483e4.1920x1080.jpg?t=1798635688" type="image/jpeg" />
+  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806400/2a9ed09562a78ebdce7ff0380701604fc1b483e4/ss_2a9ed09562a78ebdce7ff0380701604fc1b483e4.1920x1080.jpg?t=1798635688" type="image/jpeg" />
+  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806400/2a9ed09562a78ebdce7ff0380701604fc1b483e4/ss_2a9ed09562a78ebdce7ff0380701604fc1b483e4.1920x1080.jpg?t=1798635688" />
+  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5806400/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5806400/2a9ed09562a78ebdce7ff0380701604fc1b483e4/ss_2a9ed09562a78ebdce7ff0380701604fc1b483e4.1920x1080.jpg?t=1798635688" alt="Ferrylight（新規追加）" /></a></p><p>A cozy puzzle adventure where nobody says a word and the whole world is drawn in ASCII symbols. Work out what happened to the islanders, look into the past with an old lantern and bring color back to the gray islands.</p><p><a href="https://store.steampowered.com/app/5806400/">Steamでページを開く</a></p>]]></content:encoded>
+</item>
 <item>
   <title>Code &amp; Crown（新規追加）</title>
   <link>https://store.steampowered.com/app/5902240/</link>
@@ -3294,17 +3305,6 @@
   <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698630/0823b393eead7a22fc1dbe3d6bcaf9091271acc7/ss_0823b393eead7a22fc1dbe3d6bcaf9091271acc7.1920x1080.jpg?t=1798528699" type="image/jpeg" />
   <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698630/0823b393eead7a22fc1dbe3d6bcaf9091271acc7/ss_0823b393eead7a22fc1dbe3d6bcaf9091271acc7.1920x1080.jpg?t=1798528699" />
   <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5698630/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698630/0823b393eead7a22fc1dbe3d6bcaf9091271acc7/ss_0823b393eead7a22fc1dbe3d6bcaf9091271acc7.1920x1080.jpg?t=1798528699" alt="DockLoot（新規追加）" /></a></p><p>A dark idle ARPG that lives above your taskbar, where a single item can change the rules. Three heroes fight through crypts, forests and a blood-soaked abbey while you work. Take Malakor&#x27;s crown, risk your best gear on a Hex and trade your finds on the Steam Market.</p><p><a href="https://store.steampowered.com/app/5698630/">Steamでページを開く</a></p>]]></content:encoded>
-</item>
-<item>
-  <title>Car Factory Tycoon（新規追加）</title>
-  <link>https://store.steampowered.com/app/5099610/</link>
-  <guid isPermaLink="false">steam-store-published-5099610</guid>
-  <pubDate>Tue, 29 Dec 2026 07:50:16 +0000</pubDate>
-  <description>Start your own car company in a backyard workshop in 1975 and grow it into a global brand. Design your own cars, build the assembly line from hand tools to robot cells, sell to the people of a living small town and steer your factory through five decades of motoring history.</description>
-  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099610/e24a0710cdc6316d53cb87837272413b3d3eff09/ss_e24a0710cdc6316d53cb87837272413b3d3eff09.1920x1080.jpg?t=1798529874" type="image/jpeg" />
-  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099610/e24a0710cdc6316d53cb87837272413b3d3eff09/ss_e24a0710cdc6316d53cb87837272413b3d3eff09.1920x1080.jpg?t=1798529874" type="image/jpeg" />
-  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099610/e24a0710cdc6316d53cb87837272413b3d3eff09/ss_e24a0710cdc6316d53cb87837272413b3d3eff09.1920x1080.jpg?t=1798529874" />
-  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5099610/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099610/e24a0710cdc6316d53cb87837272413b3d3eff09/ss_e24a0710cdc6316d53cb87837272413b3d3eff09.1920x1080.jpg?t=1798529874" alt="Car Factory Tycoon（新規追加）" /></a></p><p>Start your own car company in a backyard workshop in 1975 and grow it into a global brand. Design your own cars, build the assembly line from hand tools to robot cells, sell to the people of a living small town and steer your factory through five decades of motoring history.</p><p><a href="https://store.steampowered.com/app/5099610/">Steamでページを開く</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
