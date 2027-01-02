@@ -5,7 +5,29 @@
 <link>https://store.steampowered.com/</link>
 <description>Games whose Steam store page just went public (detected)</description>
 <language>ja-jp</language>
-<lastBuildDate>Sat, 02 Jan 2027 03:58:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 04:27:55 +0000</lastBuildDate>
+<item>
+  <title>Trauma Adventure（新規追加）</title>
+  <link>https://store.steampowered.com/app/5914320/</link>
+  <guid isPermaLink="false">steam-store-published-5914320</guid>
+  <pubDate>Sat, 02 Jan 2027 04:27:55 +0000</pubDate>
+  <description>Search an underground hospital for a way out in this first-person psychological horror game. Switch off your flashlight to spot hidden items, solve puzzles to unlock rooms, and slam doors shut before the creatures reach you.</description>
+  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914320/9e17163fa04842f32f80391ee013c5b5a3ee72ff/ss_9e17163fa04842f32f80391ee013c5b5a3ee72ff.1920x1080.jpg?t=1798862609" type="image/jpeg" />
+  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914320/9e17163fa04842f32f80391ee013c5b5a3ee72ff/ss_9e17163fa04842f32f80391ee013c5b5a3ee72ff.1920x1080.jpg?t=1798862609" type="image/jpeg" />
+  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914320/9e17163fa04842f32f80391ee013c5b5a3ee72ff/ss_9e17163fa04842f32f80391ee013c5b5a3ee72ff.1920x1080.jpg?t=1798862609" />
+  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5914320/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5914320/9e17163fa04842f32f80391ee013c5b5a3ee72ff/ss_9e17163fa04842f32f80391ee013c5b5a3ee72ff.1920x1080.jpg?t=1798862609" alt="Trauma Adventure（新規追加）" /></a></p><p>Search an underground hospital for a way out in this first-person psychological horror game. Switch off your flashlight to spot hidden items, solve puzzles to unlock rooms, and slam doors shut before the creatures reach you.</p><p><a href="https://store.steampowered.com/app/5914320/">Steamでページを開く</a></p>]]></content:encoded>
+</item>
+<item>
+  <title>Crop Hero（新規追加）</title>
+  <link>https://store.steampowered.com/app/5901530/</link>
+  <guid isPermaLink="false">steam-store-published-5901530</guid>
+  <pubDate>Sat, 02 Jan 2027 04:27:55 +0000</pubDate>
+  <description>Harvest by hand, then grow a cozy incremental farm into a farming empire.</description>
+  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901530/2b546efc389dbda0962e99fec5f90d90382587d6/ss_2b546efc389dbda0962e99fec5f90d90382587d6.1920x1080.jpg?t=1798862873" type="image/jpeg" />
+  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901530/2b546efc389dbda0962e99fec5f90d90382587d6/ss_2b546efc389dbda0962e99fec5f90d90382587d6.1920x1080.jpg?t=1798862873" type="image/jpeg" />
+  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901530/2b546efc389dbda0962e99fec5f90d90382587d6/ss_2b546efc389dbda0962e99fec5f90d90382587d6.1920x1080.jpg?t=1798862873" />
+  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5901530/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901530/2b546efc389dbda0962e99fec5f90d90382587d6/ss_2b546efc389dbda0962e99fec5f90d90382587d6.1920x1080.jpg?t=1798862873" alt="Crop Hero（新規追加）" /></a></p><p>Harvest by hand, then grow a cozy incremental farm into a farming empire.</p><p><a href="https://store.steampowered.com/app/5901530/">Steamでページを開く</a></p>]]></content:encoded>
+</item>
 <item>
   <title>SkeletonLord: Halls of Night（新規追加）</title>
   <link>https://store.steampowered.com/app/5924390/</link>
@@ -3283,28 +3305,6 @@
   <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540070/9b423d1cc66e8c49b010235919c62a5cfd317296/ss_9b423d1cc66e8c49b010235919c62a5cfd317296.1920x1080.jpg?t=1798764953" type="image/jpeg" />
   <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540070/9b423d1cc66e8c49b010235919c62a5cfd317296/ss_9b423d1cc66e8c49b010235919c62a5cfd317296.1920x1080.jpg?t=1798764953" />
   <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5540070/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5540070/9b423d1cc66e8c49b010235919c62a5cfd317296/ss_9b423d1cc66e8c49b010235919c62a5cfd317296.1920x1080.jpg?t=1798764953" alt="Guns &amp; Generals: WWII（新規追加）" /></a></p><p>Choose a front on the world map and fight there in first person. In this turn-based World War II game, the farmer you enlist can be the rifleman who holds your last trench.</p><p><a href="https://store.steampowered.com/app/5540070/">Steamでページを開く</a></p>]]></content:encoded>
-</item>
-<item>
-  <title>Great Fishing - One Million Fish（新規追加）</title>
-  <link>https://store.steampowered.com/app/5907580/</link>
-  <guid isPermaLink="false">steam-store-published-5907580</guid>
-  <pubDate>Fri, 01 Jan 2027 01:08:06 +0000</pubDate>
-  <description>Sailors! A million fish are piled on deck and the scrapyard wants our ship. Start with a bucket, a knife and six bottle caps. Build four automated lines, sell the catch and save the Sever-7 in this first-person fish processing sim.</description>
-  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907580/fe784e9d64019ae5295a6da28b60659e9868221a/ss_fe784e9d64019ae5295a6da28b60659e9868221a.1920x1080.jpg?t=1798764395" type="image/jpeg" />
-  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907580/fe784e9d64019ae5295a6da28b60659e9868221a/ss_fe784e9d64019ae5295a6da28b60659e9868221a.1920x1080.jpg?t=1798764395" type="image/jpeg" />
-  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907580/fe784e9d64019ae5295a6da28b60659e9868221a/ss_fe784e9d64019ae5295a6da28b60659e9868221a.1920x1080.jpg?t=1798764395" />
-  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5907580/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5907580/fe784e9d64019ae5295a6da28b60659e9868221a/ss_fe784e9d64019ae5295a6da28b60659e9868221a.1920x1080.jpg?t=1798764395" alt="Great Fishing - One Million Fish（新規追加）" /></a></p><p>Sailors! A million fish are piled on deck and the scrapyard wants our ship. Start with a bucket, a knife and six bottle caps. Build four automated lines, sell the catch and save the Sever-7 in this first-person fish processing sim.</p><p><a href="https://store.steampowered.com/app/5907580/">Steamでページを開く</a></p>]]></content:encoded>
-</item>
-<item>
-  <title>Golden Waterwheel（新規追加）</title>
-  <link>https://store.steampowered.com/app/5924620/</link>
-  <guid isPermaLink="false">steam-store-published-5924620</guid>
-  <pubDate>Fri, 01 Jan 2027 01:08:06 +0000</pubDate>
-  <description>Run a hot spring town on a single waterwheel. Split power between the inn and the mine, pan for gold and steer your first cargo boat downriver. Then dig canals, build a fleet and let your captains keep trading while you’re away.</description>
-  <enclosure url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5924620/5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21/ss_5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21.1920x1080.jpg?t=1798765149" type="image/jpeg" />
-  <media:content url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5924620/5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21/ss_5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21.1920x1080.jpg?t=1798765149" type="image/jpeg" />
-  <media:thumbnail url="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5924620/5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21/ss_5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21.1920x1080.jpg?t=1798765149" />
-  <content:encoded><![CDATA[<p><a href="https://store.steampowered.com/app/5924620/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5924620/5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21/ss_5bec91e97e1cc3b7c3aeb32cbb58430d58af0c21.1920x1080.jpg?t=1798765149" alt="Golden Waterwheel（新規追加）" /></a></p><p>Run a hot spring town on a single waterwheel. Split power between the inn and the mine, pan for gold and steer your first cargo boat downriver. Then dig canals, build a fleet and let your captains keep trading while you’re away.</p><p><a href="https://store.steampowered.com/app/5924620/">Steamでページを開く</a></p>]]></content:encoded>
 </item>
 </channel>
 </rss>
